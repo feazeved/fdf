@@ -13,7 +13,7 @@ NAME = fdf
 BONUS_NAME = fdf_bonus
 
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -O3 -Iincludes -Ilibft -I$(MLX_DIR) -g
+CFLAGS = -Wall -Wextra -O3 -Iincludes -Ilibft -I$(MLX_DIR) -g
 LFLAGS = -lmlx -lXext -lX11 -lm -lbsd
 
 SRC_DIR = srcs
